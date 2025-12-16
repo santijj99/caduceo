@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane prefHeight="542.0" prefWidth="959.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.caduceo.controller.VentaController">
+   <children>
+      <TableView fx:id="tablaVenta" layoutX="14.0" layoutY="320.0" prefHeight="200.0" prefWidth="678.0">
+         <columns>
+            <TableColumn prefWidth="75.0" text="CODIGO" />
+            <TableColumn prefWidth="75.0" text="MARCA" />
+            <TableColumn prefWidth="75.0" text="MODELO" />
+         </columns>
+      </TableView>
+      <TableView fx:id="tablaArticulo" layoutX="14.0" layoutY="23.0" prefHeight="236.0" prefWidth="678.0">
+         <columns>
+            <TableColumn prefWidth="75.0" text="CODIGO" />
+            <TableColumn prefWidth="75.0" text="MARCA" />
+            <TableColumn prefWidth="75.0" text="MODELO" />
+         </columns>
+      </TableView>
+      <Button layoutX="698.0" layoutY="495.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="112.0" text="PAGAR" />
+      <Button layoutX="825.0" layoutY="495.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="112.0" text="CANCELAR" />
+   </children>
+</AnchorPane>

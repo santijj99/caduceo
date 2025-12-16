@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.caduceo.controller.ClienteDialogController">
+   <top>
+      <VBox spacing="10.0">
+         <padding>
+            <Insets bottom="10.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         <Label fx:id="lblTitulo" text="Agregar Cliente" textFill="#2c3e50">
+            <font>
+               <Font name="System Bold" size="20.0" />
+            </font>
+         </Label>
+         <Separator />
+      </VBox>
+   </top>
+   <center>
+      <VBox spacing="15.0">
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         
+         <!-- Formulario de Cliente -->
+         <GridPane hgap="10.0" vgap="10.0">
+            <columnConstraints>
+               <ColumnConstraints hgrow="SOMETIMES" minWidth="100.0" prefWidth="100.0" />
+               <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" />
+               <ColumnConstraints hgrow="SOMETIMES" minWidth="100.0" prefWidth="100.0" />
+               <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" />
+            </columnConstraints>
+            
+            <Label text="DNI:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="txtDni" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            
+            <Label text="Nombre:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <TextField fx:id="txtNombre" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+            
+            <Label text="Apellido:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtApellido" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            
+            <Label text="Dirección:" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <TextField fx:id="txtDireccion" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+            
+            <Label text="Teléfono:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="txtTelefono" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            
+            <Label text="Email:" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <TextField fx:id="txtEmail" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+            
+            <Label text="Trabajo:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <TextField fx:id="txtTrabajo" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            
+            <Label text="Estado:" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+            <ComboBox fx:id="cmbEstado" GridPane.columnIndex="3" GridPane.rowIndex="3" prefWidth="200.0" />
+         </GridPane>
+      </VBox>
+   </center>
+   <bottom>
+      <VBox spacing="10.0">
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         <Separator />
+         <!-- Botones de Acción -->
+         <HBox spacing="10.0" alignment="CENTER">
+            <Button fx:id="btnGuardar" text="Guardar" onAction="#guardarCliente" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-pref-width: 120;" />
+            <Button fx:id="btnCancelar" text="Cancelar" onAction="#cancelar" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-pref-width: 120;" />
+         </HBox>
+      </VBox>
+   </bottom>
+</BorderPane>
+
